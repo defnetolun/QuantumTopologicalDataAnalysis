@@ -11,7 +11,6 @@ This repository is intentionally kept minimal and does not contain the source co
 *Defne Tolun  
 Research Assistant  
 Department of Cognitive Security Technologies  
-Fraunhofer Institute for Applied and Integrated Security AISEC
-
+Fraunhofer Institute for Applied and Integrated Security AISEC  
 Munich, Germany  
 November 2026*
