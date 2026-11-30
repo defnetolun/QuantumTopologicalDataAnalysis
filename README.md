@@ -12,5 +12,6 @@ This repository is intentionally kept minimal and does not contain the source co
 Research Assistant  
 Department of Cognitive Security Technologies  
 Fraunhofer Institute for Applied and Integrated Security AISEC
+
 Munich, Germany  
 November 2026*
